@@ -1,6 +1,6 @@
 # HalvenMotos — Premium Motorcycle E-Commerce Template
 
-A complete frontend e-commerce template for motorcycle brands: cinematic hero carousel, shop, product pages, accessories, cart, checkout, wishlist, comparison, journal and account UI. All data is mocked locally and the architecture is ready for a real backend.
+A complete frontend e-commerce template for motorcycle brands: cinematic hero carousel, shop, product pages, accessories, cart, checkout, wishlist, comparison, journal and account UI. All data is mocked locally and the architecture is ready for a real backend..
 
 
 
